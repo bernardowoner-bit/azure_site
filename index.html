@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Azure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loginBox" class="loginBox">
+  <div class="loginContent">
+    <h2>🔐 Login VIP</h2>
+    <p>Entre com usuário e senha</p>
+
+    <input type="text" id="usuario" placeholder="Usuário">
+    <input type="password" id="senha" placeholder="Senha">
+
+    <button onclick="verificarLogin()">Entrar</button>
+
+    <p id="msg"></p>
+  </div>
+</div>
+</div>
+<header>
+  <h1>AZURE</h1>
+
+  <nav>
+    <a href="index.html">Home</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Bem-vindo ao Azure</h2>
+  <p>Escolha uma categoria abaixo.</p>
+</section>
+
+<section class="cards">
+
+  <div class="card">
+    <h3>Wallpapers</h3>
+    <p>Wallpapers incríveis.</p>
+    <button onclick="abrirPagina('wallpapers.html')">
+      Abrir
+    </button>
+  </div>
+
+  <div class="card">
+    <h3>Mods</h3>
+    <p>Mods atualizados.</p>
+    <button onclick="abrirPagina('mods.html')">
+      Abrir
+    </button>
+  </div>
+
+  <div class="card">
+    <h3>CC</h3>
+    <p>Conteúdos personalizados.</p>
+    <button onclick="abrirPagina('cc.html')">
+      Abrir
+    </button>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
